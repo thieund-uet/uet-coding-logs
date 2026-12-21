@@ -1,0 +1,48 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-7nr3xox5\main.py", line 9
+    for j in range(2,int(math.sqrt(i))):
+IndentationError: unexpected indent
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-kfvb0vwy\main.py", line 9
+    for j in range(2,int(math.sqrt(i))):
+IndentationError: unexpected indent
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-0ig5tpad\main.py", line 9
+    for j in range(2,int(math.sqrt(i))):
+IndentationError: unexpected indent
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-rms_04z1\main.py", line 9
+    for j in range(2,int(math.sqrt(i))):
+IndentationError: unexpected indent
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-71hwgiu3\main.py", line 9
+    for j in range(2,int(math.sqrt(i))):
+IndentationError: unexpected indent
+=== #6 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-9ws3yjuz\main.py", line 9
+    for j in range(2,int(math.sqrt(i))):
+IndentationError: unexpected indent
+=== #7 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-w3yf_or_\main.py", line 9
+    for j in range(2,int(math.sqrt(i))):
+IndentationError: unexpected indent
+=== #8 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-63d6_53l\main.py", line 9
+    for j in range(2,int(math.sqrt(i))):
+IndentationError: unexpected indent
+=== #9 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-nvq1l30g\main.py", line 9
+    for j in range(2,int(math.sqrt(i))):
+IndentationError: unexpected indent
+=== #10 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-phnsefpb\main.py", line 9
+    for j in range(2,int(math.sqrt(i))):
+IndentationError: unexpected indent
+=== #11 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-z0tu9b3s\main.py", line 9
+    for j in range(2,int(math.sqrt(i))):
+IndentationError: unexpected indent
+=== #12 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-y2sl9klq\main.py", line 9
+    for j in range(2,int(math.sqrt(i))):
+IndentationError: unexpected indent

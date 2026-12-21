@@ -1,0 +1,72 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-owow0709\main.py", line 7, in <module>
+    if n%i==0:
+       ~^~
+ZeroDivisionError: division by zero
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-es6hbqmn\main.py", line 7, in <module>
+    if n%i==0:
+       ~^~
+ZeroDivisionError: division by zero
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-5pksz2bq\main.py", line 7, in <module>
+    if n%i==0:
+       ~^~
+ZeroDivisionError: division by zero
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-i3hdqdye\main.py", line 7, in <module>
+    if n%i==0:
+       ~^~
+ZeroDivisionError: division by zero
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-pvbwix0e\main.py", line 7, in <module>
+    if n%i==0:
+       ~^~
+ZeroDivisionError: division by zero
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-cf3ppqco\main.py", line 7, in <module>
+    if n%i==0:
+       ~^~
+ZeroDivisionError: division by zero
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_a4_gvu8\main.py", line 7, in <module>
+    if n%i==0:
+       ~^~
+ZeroDivisionError: division by zero
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-flfn6ha6\main.py", line 7, in <module>
+    if n%i==0:
+       ~^~
+ZeroDivisionError: division by zero
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ybwdmeel\main.py", line 7, in <module>
+    if n%i==0:
+       ~^~
+ZeroDivisionError: division by zero
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-3ybu8o9n\main.py", line 7, in <module>
+    if n%i==0:
+       ~^~
+ZeroDivisionError: division by zero
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-agxibe12\main.py", line 7, in <module>
+    if n%i==0:
+       ~^~
+ZeroDivisionError: division by zero
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-tzcd8qc3\main.py", line 7, in <module>
+    if n%i==0:
+       ~^~
+ZeroDivisionError: division by zero

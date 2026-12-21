@@ -1,0 +1,60 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-3qsjqcoj\main.py", line 9
+    for j in (2,int(math.sqrt(n))+1):
+    ^^^
+IndentationError: expected an indented block after 'if' statement on line 7
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-2lfucm66\main.py", line 9
+    for j in (2,int(math.sqrt(n))+1):
+    ^^^
+IndentationError: expected an indented block after 'if' statement on line 7
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-izg3cid7\main.py", line 9
+    for j in (2,int(math.sqrt(n))+1):
+    ^^^
+IndentationError: expected an indented block after 'if' statement on line 7
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-rdnow5ok\main.py", line 9
+    for j in (2,int(math.sqrt(n))+1):
+    ^^^
+IndentationError: expected an indented block after 'if' statement on line 7
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-o55vpr4o\main.py", line 9
+    for j in (2,int(math.sqrt(n))+1):
+    ^^^
+IndentationError: expected an indented block after 'if' statement on line 7
+=== #6 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-anqn8jvd\main.py", line 9
+    for j in (2,int(math.sqrt(n))+1):
+    ^^^
+IndentationError: expected an indented block after 'if' statement on line 7
+=== #7 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-i_ee7rz8\main.py", line 9
+    for j in (2,int(math.sqrt(n))+1):
+    ^^^
+IndentationError: expected an indented block after 'if' statement on line 7
+=== #8 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ql_v1hgw\main.py", line 9
+    for j in (2,int(math.sqrt(n))+1):
+    ^^^
+IndentationError: expected an indented block after 'if' statement on line 7
+=== #9 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-rmg5n38u\main.py", line 9
+    for j in (2,int(math.sqrt(n))+1):
+    ^^^
+IndentationError: expected an indented block after 'if' statement on line 7
+=== #10 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ivgd4584\main.py", line 9
+    for j in (2,int(math.sqrt(n))+1):
+    ^^^
+IndentationError: expected an indented block after 'if' statement on line 7
+=== #11 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-mkcd31hh\main.py", line 9
+    for j in (2,int(math.sqrt(n))+1):
+    ^^^
+IndentationError: expected an indented block after 'if' statement on line 7
+=== #12 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-cd1m8swy\main.py", line 9
+    for j in (2,int(math.sqrt(n))+1):
+    ^^^
+IndentationError: expected an indented block after 'if' statement on line 7

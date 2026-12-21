@@ -1,0 +1,48 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-88s49q4h\main.py", line 9
+    for j in range(2,int(math.sqrt(n))+1):
+IndentationError: unexpected indent
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-gjerg0gs\main.py", line 9
+    for j in range(2,int(math.sqrt(n))+1):
+IndentationError: unexpected indent
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-212zu96l\main.py", line 9
+    for j in range(2,int(math.sqrt(n))+1):
+IndentationError: unexpected indent
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-pg9ngo5s\main.py", line 9
+    for j in range(2,int(math.sqrt(n))+1):
+IndentationError: unexpected indent
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-1_sawohm\main.py", line 9
+    for j in range(2,int(math.sqrt(n))+1):
+IndentationError: unexpected indent
+=== #6 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-470971ya\main.py", line 9
+    for j in range(2,int(math.sqrt(n))+1):
+IndentationError: unexpected indent
+=== #7 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-xu2fsvor\main.py", line 9
+    for j in range(2,int(math.sqrt(n))+1):
+IndentationError: unexpected indent
+=== #8 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-4z6r5azq\main.py", line 9
+    for j in range(2,int(math.sqrt(n))+1):
+IndentationError: unexpected indent
+=== #9 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-fsnvzxgh\main.py", line 9
+    for j in range(2,int(math.sqrt(n))+1):
+IndentationError: unexpected indent
+=== #10 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-6h4me7x7\main.py", line 9
+    for j in range(2,int(math.sqrt(n))+1):
+IndentationError: unexpected indent
+=== #11 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-qcmslfav\main.py", line 9
+    for j in range(2,int(math.sqrt(n))+1):
+IndentationError: unexpected indent
+=== #12 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-lnb6stud\main.py", line 9
+    for j in range(2,int(math.sqrt(n))+1):
+IndentationError: unexpected indent

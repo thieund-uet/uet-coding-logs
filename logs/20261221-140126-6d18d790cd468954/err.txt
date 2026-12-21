@@ -1,0 +1,60 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-9p7aw0vh\main.py", line 10
+    for j in (2,int(math.sqrt(n))+1):
+                                     ^
+IndentationError: unindent does not match any outer indentation level
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-93gggf8b\main.py", line 10
+    for j in (2,int(math.sqrt(n))+1):
+                                     ^
+IndentationError: unindent does not match any outer indentation level
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-zj7876_k\main.py", line 10
+    for j in (2,int(math.sqrt(n))+1):
+                                     ^
+IndentationError: unindent does not match any outer indentation level
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-yelcki9j\main.py", line 10
+    for j in (2,int(math.sqrt(n))+1):
+                                     ^
+IndentationError: unindent does not match any outer indentation level
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-w7rnp9j6\main.py", line 10
+    for j in (2,int(math.sqrt(n))+1):
+                                     ^
+IndentationError: unindent does not match any outer indentation level
+=== #6 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-fqzvjd7a\main.py", line 10
+    for j in (2,int(math.sqrt(n))+1):
+                                     ^
+IndentationError: unindent does not match any outer indentation level
+=== #7 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-yh74mcuo\main.py", line 10
+    for j in (2,int(math.sqrt(n))+1):
+                                     ^
+IndentationError: unindent does not match any outer indentation level
+=== #8 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-p_pjyf3i\main.py", line 10
+    for j in (2,int(math.sqrt(n))+1):
+                                     ^
+IndentationError: unindent does not match any outer indentation level
+=== #9 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-3s_km4x7\main.py", line 10
+    for j in (2,int(math.sqrt(n))+1):
+                                     ^
+IndentationError: unindent does not match any outer indentation level
+=== #10 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-6g7sbxzn\main.py", line 10
+    for j in (2,int(math.sqrt(n))+1):
+                                     ^
+IndentationError: unindent does not match any outer indentation level
+=== #11 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-p38zv9g_\main.py", line 10
+    for j in (2,int(math.sqrt(n))+1):
+                                     ^
+IndentationError: unindent does not match any outer indentation level
+=== #12 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-v4_c7u_n\main.py", line 10
+    for j in (2,int(math.sqrt(n))+1):
+                                     ^
+IndentationError: unindent does not match any outer indentation level

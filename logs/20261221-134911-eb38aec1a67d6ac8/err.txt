@@ -1,0 +1,60 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-w98cu42c\main.py", line 7
+    for j in (2,int(math.sqrt(i)+1):
+                                   ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-irv5r018\main.py", line 7
+    for j in (2,int(math.sqrt(i)+1):
+                                   ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_2qte0gx\main.py", line 7
+    for j in (2,int(math.sqrt(i)+1):
+                                   ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-l50tdap_\main.py", line 7
+    for j in (2,int(math.sqrt(i)+1):
+                                   ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-s3jt5bc0\main.py", line 7
+    for j in (2,int(math.sqrt(i)+1):
+                                   ^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-g_galmkb\main.py", line 7
+    for j in (2,int(math.sqrt(i)+1):
+                                   ^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-p8b5fn_r\main.py", line 7
+    for j in (2,int(math.sqrt(i)+1):
+                                   ^
+SyntaxError: invalid syntax
+=== #8 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-pzaljbgd\main.py", line 7
+    for j in (2,int(math.sqrt(i)+1):
+                                   ^
+SyntaxError: invalid syntax
+=== #9 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_i7e0kzb\main.py", line 7
+    for j in (2,int(math.sqrt(i)+1):
+                                   ^
+SyntaxError: invalid syntax
+=== #10 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-kkrlngmg\main.py", line 7
+    for j in (2,int(math.sqrt(i)+1):
+                                   ^
+SyntaxError: invalid syntax
+=== #11 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-1n3pqg5p\main.py", line 7
+    for j in (2,int(math.sqrt(i)+1):
+                                   ^
+SyntaxError: invalid syntax
+=== #12 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-g18rkb_9\main.py", line 7
+    for j in (2,int(math.sqrt(i)+1):
+                                   ^
+SyntaxError: invalid syntax

@@ -1,0 +1,75 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-20k08ov0\main.py", line 7
+    if x%i=!0:
+          ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-wsjynvdr\main.py", line 7
+    if x%i=!0:
+          ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-x2b_4lni\main.py", line 7
+    if x%i=!0:
+          ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-3vwb2c_m\main.py", line 7
+    if x%i=!0:
+          ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-klup8j47\main.py", line 7
+    if x%i=!0:
+          ^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-uwqrt8hz\main.py", line 7
+    if x%i=!0:
+          ^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-yjm5vhp8\main.py", line 7
+    if x%i=!0:
+          ^
+SyntaxError: invalid syntax
+=== #8 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-3uq0_z8q\main.py", line 7
+    if x%i=!0:
+          ^
+SyntaxError: invalid syntax
+=== #9 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-6cvsd_td\main.py", line 7
+    if x%i=!0:
+          ^
+SyntaxError: invalid syntax
+=== #10 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-0ub_6qk_\main.py", line 7
+    if x%i=!0:
+          ^
+SyntaxError: invalid syntax
+=== #11 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-267l4hy1\main.py", line 7
+    if x%i=!0:
+          ^
+SyntaxError: invalid syntax
+=== #12 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-knoxypqj\main.py", line 7
+    if x%i=!0:
+          ^
+SyntaxError: invalid syntax
+=== #13 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-i_0j0iq9\main.py", line 7
+    if x%i=!0:
+          ^
+SyntaxError: invalid syntax
+=== #14 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-icw5e5zu\main.py", line 7
+    if x%i=!0:
+          ^
+SyntaxError: invalid syntax
+=== #15 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_2jv8yra\main.py", line 7
+    if x%i=!0:
+          ^
+SyntaxError: invalid syntax

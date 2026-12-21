@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-2yu5fhl9\main.py", line 3, in <module>
+    dem
+NameError: name 'dem' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-9_scgt_5\main.py", line 3, in <module>
+    dem
+NameError: name 'dem' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-1zax8pwb\main.py", line 3, in <module>
+    dem
+NameError: name 'dem' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-qy8nb6i2\main.py", line 3, in <module>
+    dem
+NameError: name 'dem' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-q2lmbq8d\main.py", line 3, in <module>
+    dem
+NameError: name 'dem' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-s4vn9oj2\main.py", line 3, in <module>
+    dem
+NameError: name 'dem' is not defined

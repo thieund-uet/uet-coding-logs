@@ -1,0 +1,60 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-tnomqzj_\main.py", line 9
+    return  n
+    ^^^^^^^^^
+SyntaxError: 'return' outside function
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-2qxz7mh0\main.py", line 9
+    return  n
+    ^^^^^^^^^
+SyntaxError: 'return' outside function
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-0ujsga_z\main.py", line 9
+    return  n
+    ^^^^^^^^^
+SyntaxError: 'return' outside function
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-8e6ir36u\main.py", line 9
+    return  n
+    ^^^^^^^^^
+SyntaxError: 'return' outside function
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-xc880ntr\main.py", line 9
+    return  n
+    ^^^^^^^^^
+SyntaxError: 'return' outside function
+=== #6 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-hly8a3bg\main.py", line 9
+    return  n
+    ^^^^^^^^^
+SyntaxError: 'return' outside function
+=== #7 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-dwap5tb3\main.py", line 9
+    return  n
+    ^^^^^^^^^
+SyntaxError: 'return' outside function
+=== #8 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-21pey112\main.py", line 9
+    return  n
+    ^^^^^^^^^
+SyntaxError: 'return' outside function
+=== #9 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-k3vtnmym\main.py", line 9
+    return  n
+    ^^^^^^^^^
+SyntaxError: 'return' outside function
+=== #10 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-de_1x8xd\main.py", line 9
+    return  n
+    ^^^^^^^^^
+SyntaxError: 'return' outside function
+=== #11 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-v0ves0d3\main.py", line 9
+    return  n
+    ^^^^^^^^^
+SyntaxError: 'return' outside function
+=== #12 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-dsymnbpx\main.py", line 9
+    return  n
+    ^^^^^^^^^
+SyntaxError: 'return' outside function

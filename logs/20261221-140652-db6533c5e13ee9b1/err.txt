@@ -1,0 +1,90 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-qjzxdego\main.py", line 6, in <module>
+    for i in range(2,int(math.sqrt(x))):
+                         ~~~~~~~~~^^^
+TypeError: must be real number, not type
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-qjisspj2\main.py", line 6, in <module>
+    for i in range(2,int(math.sqrt(x))):
+                         ~~~~~~~~~^^^
+TypeError: must be real number, not type
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-4mfwah2h\main.py", line 6, in <module>
+    for i in range(2,int(math.sqrt(x))):
+                         ~~~~~~~~~^^^
+TypeError: must be real number, not type
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-mbkrsgqt\main.py", line 6, in <module>
+    for i in range(2,int(math.sqrt(x))):
+                         ~~~~~~~~~^^^
+TypeError: must be real number, not type
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-6y7d291a\main.py", line 6, in <module>
+    for i in range(2,int(math.sqrt(x))):
+                         ~~~~~~~~~^^^
+TypeError: must be real number, not type
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-9ua395f5\main.py", line 6, in <module>
+    for i in range(2,int(math.sqrt(x))):
+                         ~~~~~~~~~^^^
+TypeError: must be real number, not type
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-4ru_9mv2\main.py", line 6, in <module>
+    for i in range(2,int(math.sqrt(x))):
+                         ~~~~~~~~~^^^
+TypeError: must be real number, not type
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-t9y3wl4g\main.py", line 6, in <module>
+    for i in range(2,int(math.sqrt(x))):
+                         ~~~~~~~~~^^^
+TypeError: must be real number, not type
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-o85snc2b\main.py", line 6, in <module>
+    for i in range(2,int(math.sqrt(x))):
+                         ~~~~~~~~~^^^
+TypeError: must be real number, not type
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-8ua6hrfr\main.py", line 6, in <module>
+    for i in range(2,int(math.sqrt(x))):
+                         ~~~~~~~~~^^^
+TypeError: must be real number, not type
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-0m0sm4wf\main.py", line 6, in <module>
+    for i in range(2,int(math.sqrt(x))):
+                         ~~~~~~~~~^^^
+TypeError: must be real number, not type
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-1xw16zgl\main.py", line 6, in <module>
+    for i in range(2,int(math.sqrt(x))):
+                         ~~~~~~~~~^^^
+TypeError: must be real number, not type
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-h1gl0nwi\main.py", line 6, in <module>
+    for i in range(2,int(math.sqrt(x))):
+                         ~~~~~~~~~^^^
+TypeError: must be real number, not type
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-rnk9u_50\main.py", line 6, in <module>
+    for i in range(2,int(math.sqrt(x))):
+                         ~~~~~~~~~^^^
+TypeError: must be real number, not type
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-b9wepxwx\main.py", line 6, in <module>
+    for i in range(2,int(math.sqrt(x))):
+                         ~~~~~~~~~^^^
+TypeError: must be real number, not type

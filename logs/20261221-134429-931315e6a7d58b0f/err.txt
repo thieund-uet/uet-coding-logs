@@ -1,0 +1,20 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-cmfsvxw5\main.py", line 13
+    print(f"{thuong}:.2f)
+          ^
+SyntaxError: unterminated f-string literal (detected at line 13)
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-iealj57s\main.py", line 13
+    print(f"{thuong}:.2f)
+          ^
+SyntaxError: unterminated f-string literal (detected at line 13)
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ztz3vnlx\main.py", line 13
+    print(f"{thuong}:.2f)
+          ^
+SyntaxError: unterminated f-string literal (detected at line 13)
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ixlotuqc\main.py", line 13
+    print(f"{thuong}:.2f)
+          ^
+SyntaxError: unterminated f-string literal (detected at line 13)
